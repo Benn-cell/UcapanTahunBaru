@@ -1,0 +1,58 @@
+/* Asas Body */
+body, html {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+  overflow: hidden;
+  font-family: 'Arial', sans-serif;
+  background: #000;
+  color: #fff;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.container {
+  position: absolute;
+  text-align: center;
+  z-index: 10;
+}
+
+h1, p {
+  margin: 10px 0;
+  opacity: 0;
+  animation: fadeIn 3s forwards;
+}
+
+p {
+  animation-delay: 1s;
+}
+
+@keyframes fadeIn {
+  to {
+    opacity: 1;
+  }
+}
+
+button {
+  margin-top: 20px;
+  padding: 10px 20px;
+  font-size: 16px;
+  cursor: pointer;
+  border: none;
+  border-radius: 5px;
+  background-color: #ff0;
+  color: #000;
+  transition: 0.3s;
+}
+
+button:hover {
+  background-color: #ffc107;
+}
+
+/* Canvas Fullscreen */
+canvas {
+  position: absolute;
+  top: 0;
+  left: 0;
+}
